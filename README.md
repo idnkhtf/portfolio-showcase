@@ -1,14 +1,15 @@
 # 程式設計與演算法作品集（視覺與成果展示）
 
-整理了我於課程與專題實作中所完成的專案畫面與說明，涵蓋 **網頁版面設計、iOS 遊戲介面、Python 爬蟲與 GUI、軟硬體互動遊戲，以及 13 項 C++ 資料結構與演算法實作結果**。
+本倉庫整理了我於課程與專題實作中所完成的專案畫面與說明，涵蓋 **網頁版面設計、iOS 遊戲介面、Python 爬蟲與 GUI、軟硬體互動遊戲，以及 13 項 C++ 資料結構與演算法實作結果**。
 
-> **說明**：目前以**專案截圖、功能說明與學習紀錄**為主，完整排版版本可參考 [`docs/作品集.pdf`](./docs/作品集.pdf)。
+> **說明**：本倉庫目前以**專案截圖、功能說明與學習紀錄**為主，完整排版版本可參考 [`docs/作品集.pdf`](./docs/作品集.pdf)。
 
 ---
 
 ## 目錄
 
 - [程式設計與演算法作品集（視覺與成果展示）](#程式設計與演算法作品集視覺與成果展示)
+  - [目錄](#目錄)
   - [專案總覽](#專案總覽)
   - [一、程式設計與應用開發](#一程式設計與應用開發)
     - [1. Louisa Coffee 網頁設計（獨立製作）](#1-louisa-coffee-網頁設計獨立製作)
@@ -35,14 +36,16 @@
 - **畫面與功能呈現**：以路易莎咖啡為主題的網頁版面，上方設有導覽列（Home、News、Product description、VIP 相關、Location、About），主畫面呈現 COFFEE、CAKE、DRIP COFFEE 與 LOGO 展示區塊。
 - **實作重點**：規劃主頁與產品區塊的版面配置，搭配 CSS 樣式調整咖啡主題視覺，並運用超連結與內部錨點（Internal Anchor Links）串聯不同頁面與區塊。
 - **學習收穫**：熟悉 HTML 結構與 CSS 排版樣式，建立多區塊網頁跳轉與版面設計的基礎。
-- **截圖**：`![Louisa Coffee 網頁設計](./assets/01_louisa_coffee.png)`
+- **截圖**：
+  ![Louisa Coffee 網頁設計](imgs/01_louisa_coffee.png)
 
 ### 2. 木魚及猜拳遊戲 iOS App（共同製作）
 - **畫面與功能呈現**：畫面包含猜拳對戰介面、勝負結果提示與重新開始按鈕、遊戲歷史紀錄（Game History）列表，以及木魚遊戲與最高紀錄/狀態顯示。
 - **實作重點**：設計木魚與猜拳兩種小遊戲的遊玩流程與規則，並在遊戲結束後將紀錄存至 **Core Data**，方便後續查看與管理歷史紀錄。
 - **團隊分工與我的角色**：【補充你負責的部分，例如：參與遊戲規則設計、Core Data 歷史紀錄存取，以及與隊友協作完成介面串接。】
 - **學習收穫**：理解 iOS 遊戲流程、Core Data 本地儲存應用，以及多人合作開發的協作方式。
-- **截圖**：`![木魚及猜拳遊戲截圖](./assets/02_muyu_rps.png)`
+- **截圖**：
+  ![木魚及猜拳遊戲截圖](imgs/02_muyu_rps.png)
 
 ---
 
@@ -52,14 +55,16 @@
 - **畫面與功能呈現**：以簡潔視窗介面呈現「星座查詢系統」，提供輸入框、查詢按鈕、更新星座按鈕，以及星座名稱、日期區間、簡介與「跳轉至今日運勢」按鈕。
 - **實作重點**：結合 Python 爬蟲抓取星座資料，並以 **Tkinter** 建立互動介面，支援手動輸入或隨機挑選星座，顯示簡介並切換查看今日運勢。
 - **學習收穫**：練習將爬蟲取得的資料接上 Tkinter 介面與按鈕事件，提升介面與程式邏輯整合能力。
-- **截圖**：`![星座查詢系統截圖](./assets/03_constellation.png)`
+- **截圖**：
+  ![星座查詢系統截圖](imgs/03_constellation.png)
 
 ### 2. 太鼓達人小遊戲 × Arduino 硬體控制（共同製作）
 - **畫面與功能呈現**：包含遊戲開始畫面、橫向／直向移動的擊打介面、即時分數與 Perfect / Cool / Miss 統計、結算畫面，以及 Arduino 麵包板線路與自製實體按鈕照片。
 - **實作重點**：規劃古風版（橫向移動）與科技版（直向移動）兩種版本，並以 **Python** 與 **Arduino** 結合電路、導線、紙箱與觸發按鈕，讓玩家透過實體按鍵在限時內累積分數。
 - **團隊分工與我的角色**：【補充你負責的部分，例如：硬體按鈕與電路測試、Python 遊戲邏輯或介面呈現。】
 - **學習收穫**：體驗軟硬體連動與實體互動設計，並累積團隊合作與問題排除經驗。
-- **截圖**：`![太鼓達人小遊戲與硬體截圖](./assets/04_taiko_arduino.png)`
+- **截圖**：
+  ![太鼓達人小遊戲與硬體截圖](imgs/04_taiko_arduino.png)
 
 ---
 
@@ -68,36 +73,48 @@
 以下為課程中完成的 13 項 C++ 資料結構與演算法實作畫面與功能紀錄：
 
 1. **Selection Sort vs. Bubble Sort and Binary Search**
-   - 設定 `n` 與 `range` 產生亂數整數，比較 Selection Sort 與 Bubble Sort 的排序結果與 CPU 執行時間，並建立 Binary Search Tree 進行目標值搜尋。
-2. **排列（遞迴）＋ 河內塔**
+   - 設定 `n` 與 `range` 產生亂數整數，比較 Selection Sort 與 Bubble Sort 的排序結果與 CPU 執行時間，並建立 Binary Search Tree 進行目標值搜尋。 
+     ![演算法實作截圖](imgs/05-1_sorting_eval.png.jpg)
+1. **排列（遞迴）＋ 河內塔**
    - 以遞迴產生排列組合與交換步驟，並輸出河內塔圓盤移動步驟。
-3. **Magic Squares（魔術矩陣）**
+     ![演算法實作截圖](imgs/05-2_sorting_eval.jpg)
+2. **Magic Squares（魔術矩陣）**
    - 輸入奇數大小產生行列與對角線總和相等的魔術矩陣，支援不同起點/方向與方陣呈現。
-4. **老鼠走迷宮**
+     ![演算法實作截圖](imgs/05-3_sorting_eval.jpg)
+3. **老鼠走迷宮**
    - 讀取迷宮資料與起終點座標，模擬尋找從入口到出口的路徑。
-5. **中序運算式轉為後序、前序運算式**
+     ![演算法實作截圖](imgs/05-4_sorting_eval.jpg)
+4. **中序運算式轉為後序、前序運算式**
    - 支援常見運算子與括號、單/多位元運算元，完成中序轉後序／前序與後序轉前序，並可追蹤堆疊變化過程。
-6. **單向、雙向鏈結串列**
+     ![演算法實作截圖](imgs/05-5_sorting_eval.jpg)
+5. **單向、雙向鏈結串列**
    - 實作單向環狀串列、雙向環狀串列與 Linked Stack，支援新增、搜尋、前後插入、刪除、亂數插入與清空等操作。
-7. **BST Insertion, Deletion, Search, Traversal**
+     ![演算法實作截圖](imgs/05-6_sorting_eval.jpg)
+6. **BST Insertion, Deletion, Search, Traversal**
    - 實作二元搜尋樹（BST）的遞迴與非遞迴新增、刪除、搜尋、亂數產生，以及前序、中序、後序走訪輸出。
-8. **Traversal & Determining a Binary Tree**
+     ![演算法實作截圖](imgs/05-7_sorting_eval.jpg)
+7. **Traversal & Determining a Binary Tree**
    - 實作非遞迴前/中/後序走訪與佇列階層走訪、非遞迴增刪查，並由走訪序列建構與比對二元樹。
-9. **實作新增堆積、刪除堆積並利用其完成排序**
+     ![演算法實作截圖](imgs/05-8_sorting_eval.jpg)
+8. **實作新增堆積、刪除堆積並利用其完成排序**
    - 實作 Max Heap 的新增與刪除，利用堆積完成排序，並與 $O(n^2)$ 排序演算法進行效能比較。
-10. **Shortest Paths & Transitive Closure**
+     ![演算法實作截圖](imgs/05-9_sorting_eval.jpg)
+9.  **Shortest Paths & Transitive Closure**
     - 支援亂數生成或讀取相鄰矩陣，計算單一起點到各點最短路徑、任意兩點間最短路徑與遞移閉包，並可控制過程輸出。
-11. **MST: Kruskal's and Prim's Algorithms**
+     ![演算法實作截圖](imgs/05-10_sorting_eval.jpg)
+10. **MST: Kruskal's and Prim's Algorithms**
     - 支援亂數生成或讀取相鄰矩陣，實作 Kruskal 與 Prim 演算法求最小延展樹，並呈現邊資訊與執行時間。
-12. **Topological Sequences**
+     ![演算法實作截圖](imgs/05-11_sorting_eval.jpg)
+11. **Topological Sequences**
     - 支援亂數生成有向圖相鄰矩陣並轉為相鄰串列，求出一組或所有拓樸排序序列，若無解則輸出提示。
-13. **Performance Evaluation for Sorting Algorithms**
+     ![演算法實作截圖](imgs/05-12_sorting_eval.jpg)
+12. **Performance Evaluation for Sorting Algorithms**
     - 在不同資料量與範圍下測試多種排序演算法（含 Selection、Insertion、Bubble、Quick、Merge、Heap、Radix 等）的 CPU 執行時間，並以折線圖呈現比較結果。
-
-- **截圖**：`![演算法實作截圖](./assets/13_sorting_eval.png)`
-
+     ![演算法實作截圖](imgs/05-13_sorting_eval.jpg)
 ---
-
 ## 完整作品集文件
 
-- 完整排版 PDF：[`docs/作品集.pdf`](./docs/作品集.pdf)
+- 完整排版 PDF：[`docs/作品集.pdf`](docs/作品集.pdf)
+## 完整作品集文件
+
+- 完整排版 PDF：[`docs/作品集.pdf`](docs/作品集.pdf)
