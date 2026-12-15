@@ -111,10 +111,3 @@
 12. **Performance Evaluation for Sorting Algorithms**
     - 在不同資料量與範圍下測試多種排序演算法（含 Selection、Insertion、Bubble、Quick、Merge、Heap、Radix 等）的 CPU 執行時間，並以折線圖呈現比較結果。
      ![演算法實作截圖](imgs/05-13_sorting_eval.jpg)
----
-## 完整作品集文件
-
-- 完整排版 PDF：[`docs/作品集.pdf`](docs/作品集.pdf)
-## 完整作品集文件
-
-- 完整排版 PDF：[`docs/作品集.pdf`](docs/作品集.pdf)
