@@ -70,7 +70,7 @@
 
 1. **Selection Sort vs. Bubble Sort and Binary Search**
    - 設定 `n` 與 `range` 產生亂數整數，比較 Selection Sort 與 Bubble Sort 的排序結果與 CPU 執行時間，並建立 Binary Search Tree 進行目標值搜尋。 
-     ![演算法實作截圖](imgs/05-1_sorting_eval.png.jpg)
+     ![演算法實作截圖](imgs/05-1_sorting_eval.jpg)
 1. **排列（遞迴）＋ 河內塔**
    - 以遞迴產生排列組合與交換步驟，並輸出河內塔圓盤移動步驟。
      ![演算法實作截圖](imgs/05-2_sorting_eval.jpg)
