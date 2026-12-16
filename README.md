@@ -70,40 +70,40 @@
 
 1. **Selection Sort vs. Bubble Sort and Binary Search**
    - 設定 `n` 與 `range` 產生亂數整數，比較 Selection Sort 與 Bubble Sort 的排序結果與 CPU 執行時間，並建立 Binary Search Tree 進行目標值搜尋。 
-![演算法實作截圖](imgs/05-1_sorting_eval.jpg)
+   - ![演算法實作截圖](imgs/05-1_sorting_eval.jpg)
 1. **排列（遞迴）＋ 河內塔**
    - 以遞迴產生排列組合與交換步驟，並輸出河內塔圓盤移動步驟。
-     ![演算法實作截圖](imgs/05-2_sorting_eval.jpg)
+   - ![演算法實作截圖](imgs/05-2_sorting_eval.jpg)
 2. **Magic Squares（魔術矩陣）**
    - 輸入奇數大小產生行列與對角線總和相等的魔術矩陣，支援不同起點/方向與方陣呈現。
-     ![演算法實作截圖](imgs/05-3_sorting_eval.jpg)
+   - ![演算法實作截圖](imgs/05-3_sorting_eval.jpg)
 3. **老鼠走迷宮**
    - 讀取迷宮資料與起終點座標，模擬尋找從入口到出口的路徑。
-     ![演算法實作截圖](imgs/05-4_sorting_eval.jpg)
+   - ![演算法實作截圖](imgs/05-4_sorting_eval.jpg)
 4. **中序運算式轉為後序、前序運算式**
    - 支援常見運算子與括號、單/多位元運算元，完成中序轉後序／前序與後序轉前序，並可追蹤堆疊變化過程。
-     ![演算法實作截圖](imgs/05-5_sorting_eval.jpg)
+   - ![演算法實作截圖](imgs/05-5_sorting_eval.jpg)
 5. **單向、雙向鏈結串列**
    - 實作單向環狀串列、雙向環狀串列與 Linked Stack，支援新增、搜尋、前後插入、刪除、亂數插入與清空等操作。
-     ![演算法實作截圖](imgs/05-6_sorting_eval.jpg)
+   - ![演算法實作截圖](imgs/05-6_sorting_eval.jpg)
 6. **BST Insertion, Deletion, Search, Traversal**
    - 實作二元搜尋樹（BST）的遞迴與非遞迴新增、刪除、搜尋、亂數產生，以及前序、中序、後序走訪輸出。
-     ![演算法實作截圖](imgs/05-7_sorting_eval.jpg)
+   - ![演算法實作截圖](imgs/05-7_sorting_eval.jpg)
 7. **Traversal & Determining a Binary Tree**
    - 實作非遞迴前/中/後序走訪與佇列階層走訪、非遞迴增刪查，並由走訪序列建構與比對二元樹。
-     ![演算法實作截圖](imgs/05-8_sorting_eval.jpg)
+   - ![演算法實作截圖](imgs/05-8_sorting_eval.jpg)
 8. **實作新增堆積、刪除堆積並利用其完成排序**
    - 實作 Max Heap 的新增與刪除，利用堆積完成排序，並與 $O(n^2)$ 排序演算法進行效能比較。
-     ![演算法實作截圖](imgs/05-9_sorting_eval.jpg)
+   - ![演算法實作截圖](imgs/05-9_sorting_eval.jpg)
 9.  **Shortest Paths & Transitive Closure**
     - 支援亂數生成或讀取相鄰矩陣，計算單一起點到各點最短路徑、任意兩點間最短路徑與遞移閉包，並可控制過程輸出。
-     ![演算法實作截圖](imgs/05-10_sorting_eval.jpg)
+    - ![演算法實作截圖](imgs/05-10_sorting_eval.jpg)
 10. **MST: Kruskal's and Prim's Algorithms**
     - 支援亂數生成或讀取相鄰矩陣，實作 Kruskal 與 Prim 演算法求最小延展樹，並呈現邊資訊與執行時間。
-     ![演算法實作截圖](imgs/05-11_sorting_eval.jpg)
+    - ![演算法實作截圖](imgs/05-11_sorting_eval.jpg)
 11. **Topological Sequences**
     - 支援亂數生成有向圖相鄰矩陣並轉為相鄰串列，求出一組或所有拓樸排序序列，若無解則輸出提示。
-     ![演算法實作截圖](imgs/05-12_sorting_eval.jpg)
+    - ![演算法實作截圖](imgs/05-12_sorting_eval.jpg)
 12. **Performance Evaluation for Sorting Algorithms**
     - 在不同資料量與範圍下測試多種排序演算法（含 Selection、Insertion、Bubble、Quick、Merge、Heap、Radix 等）的 CPU 執行時間，並以折線圖呈現比較結果。
-     ![演算法實作截圖](imgs/05-13_sorting_eval.jpg)
+    - ![演算法實作截圖](imgs/05-13_sorting_eval.jpg)
